@@ -137,10 +137,10 @@ class Product extends Model
     public function getImageUrlAttribute()
     {
         if (!$this->product_image) {
-            return 'https://ui-avatars.com/api/?name=' .  $this->name . '&background=f8f9fa&color=6c757d?format=svg';
+            return asset('images/placeholder-product.svg');
         }
         if (Str::startsWith($this->product_image, ['https://', 'http://'])) {
-            return $this->image;
+            return $this->product_image;
         }
         return asset('storage/' . $this->product_image);
     }
