@@ -1,4 +1,4 @@
-    <?php
+<?php
 
     use App\Http\Controllers\Dashboard\AdminController;
     use App\Http\Controllers\Dashboard\CategoriesController;

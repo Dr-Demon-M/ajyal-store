@@ -13,7 +13,7 @@ class HomeController extends Controller
     {
 
         $trending = Product::with('category')->where('show_in_home', 'trending')->take(8)->get();
-        $slider = Product::with('category')->where('show_in_home', 'slider  ')->take(3)->get();
+        $slider = Product::with('category')->where('show_in_home', 'slider')->take(3)->get();
         $new = Product::with('category')->where('show_in_home', 'small-banner')->take(2)->get();
         $largeBanner = Product::with('category')->where('show_in_home', 'banner')->take(2)->get();
         $bestOffer = Product::whereNotNull('compare_price')->orderByRaw('(compare_price - price) DESC')->take(3)->get();

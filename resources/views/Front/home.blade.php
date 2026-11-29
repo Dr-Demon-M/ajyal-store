@@ -93,7 +93,7 @@
             </div>
             <div class="row">
                 @foreach ($trending as $product)
-                    <x-front.product-Card :product="$product" />
+                    <x-front.product-card :product="$product" />
                 @endforeach
             </div>
         </div>
@@ -154,6 +154,7 @@
                             </div>
                         @endforeach
                     </div>
+                    @if ($specialCard)
                     <!-- Start Banner -->
                     <div class="single-banner right"
                         style="background-image:url('{{ $specialCard->image_url }}');margin-top: 30px;">
@@ -170,6 +171,7 @@
                         </div>
                     </div>
                     <!-- End Banner -->
+                    @endif
                 </div>
                 <div class="col-lg-4 col-md-12 col-12">
                     <div class="offer-content">
