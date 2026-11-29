@@ -25,7 +25,8 @@ class Admin extends User implements MustVerifyEmail
         'super_admin',
         'status',
         'store_id',
-        'role'
+        'role',
+        'email_verified_at'
     ];
 
     protected $hidden = [
