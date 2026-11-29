@@ -25,6 +25,6 @@ class DatabaseSeeder extends Seeder
         // Store::factory(5)->create();
         // Product::factory(10)->create();
         // $this->call(UserSeeder::class);
-        $this->call([CategorySeeder::class, StoreSeeder::class, ProductSeeder::class]);
+        $this->call([AdminSeeder::class, CategorySeeder::class, StoreSeeder::class, ProductSeeder::class]);
     }
 }
