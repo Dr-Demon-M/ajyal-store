@@ -68,7 +68,7 @@ php artisan key:generate
 #    then set DB_DATABASE / DB_USERNAME / DB_PASSWORD in .env
 
 # 5. Run migrations and seeders
-php artisan migrate --seed
+php artisan migrate --seed   # also creates demo admin: admin@example.com / password
 
 # 6. Install and build frontend assets
 npm install
